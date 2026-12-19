@@ -17,7 +17,7 @@
             {{ $kegiatan->nama_kegiatan }}
         </h3>
         <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface-white text-dark text-body-md font-semibold group-hover:bg-lime transition-colors">
-            Baca <span class="text-xs">↗</span>
+            Baca <x-material-icon name="arrow_outward" class="text-[16px]"/>
         </span>
     </div>
 </a>

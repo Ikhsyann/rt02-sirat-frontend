@@ -7,7 +7,7 @@
                 <span>/</span>
                 <span class="text-dark font-semibold">Berita & Kegiatan</span>
             </nav>
-            <div class="mb-4"><a href="{{ route('beranda') }}" class="inline-flex items-center gap-2 text-sm font-semibold text-dark hover:text-mid transition-colors">← Kembali ke beranda</a></div>
+            <div class="mb-4"><a href="{{ route('beranda') }}" class="inline-flex items-center gap-2 text-sm font-semibold text-dark hover:text-mid transition-colors"><x-material-icon name="arrow_back" class="text-[16px]"/> Kembali ke beranda</a></div>
             <h1 class="text-headline-lg text-dark tracking-tight">
                 Berita & kegiatan <span class="font-serif italic font-normal text-mid">warga</span>
             </h1>
@@ -26,7 +26,7 @@
                        class="w-full pl-10 pr-4 py-2.5 rounded-full bg-surface-white border border-border-line/50 text-xs text-dark placeholder:text-text-secondary/70 focus:ring-2 focus:ring-lime focus:border-lime transition-all"/>
             </div>
             <button type="submit" class="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-full bg-dark text-surface-white text-xs font-semibold hover:bg-mid transition-all active:scale-95">
-                Terapkan filter <span class="w-5 h-5 rounded-full bg-lime text-dark flex items-center justify-center text-[10px]">↗</span>
+                Terapkan filter <span class="w-5 h-5 rounded-full bg-lime text-dark flex items-center justify-center"><x-material-icon name="arrow_outward" class="text-[13px]"/></span>
             </button>
             @if($q !== '')
                 <a href="{{ route('kegiatan.index') }}" class="text-xs text-text-secondary hover:text-dark underline underline-offset-4 text-center px-2">Reset</a>
@@ -65,7 +65,7 @@
                         <span class="text-xs text-text-secondary">Dokumentasi resmi RT 02</span>
                         <a href="{{ route('kegiatan.show', $item) }}" class="inline-flex items-center gap-2 text-xs font-semibold text-dark hover:text-mid transition-colors group">
                             Baca selengkapnya
-                            <span class="w-7 h-7 rounded-full bg-lime text-dark flex items-center justify-center transition-transform group-hover:scale-110 text-[11px]">↗</span>
+                            <span class="w-7 h-7 rounded-full bg-lime text-dark flex items-center justify-center transition-transform group-hover:scale-110"><x-material-icon name="arrow_outward" class="text-[15px]"/></span>
                         </a>
                     </div>
                 </div>

@@ -8,7 +8,7 @@
             <span>/</span>
             <span class="text-dark font-semibold">Data Keluarga</span>
         </nav>
-        <a href="{{ route('dashboard') }}" class="inline-flex items-center gap-2 text-sm font-semibold text-dark hover:text-mid transition-colors">← Beranda Warga</a>
+        <a href="{{ route('dashboard') }}" class="inline-flex items-center gap-2 text-sm font-semibold text-dark hover:text-mid transition-colors"><x-material-icon name="arrow_back" class="text-[16px]"/> Beranda Warga</a>
 
         <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
             <div class="max-w-3xl flex flex-col gap-3">
@@ -34,7 +34,7 @@
             <x-material-icon name="link_off" class="text-3xl text-mid mb-3"/>
             <h2 class="text-dark text-headline-sm font-bold mb-1">Akun belum terhubung ke kartu keluarga</h2>
             <p class="text-text-secondary text-body-md max-w-xl mx-auto">Data kependudukan Anda belum dipetakan. Silakan hubungi pengurus RT untuk verifikasi NIK agar akun warga tertaut dengan data keluarga Anda.</p>
-            <a href="{{ route('layanan.nomor-darurat') }}" class="mt-4 inline-flex items-center gap-2 text-xs font-semibold text-dark hover:text-mid">Lihat nomor darurat <span>↗</span></a>
+            <a href="{{ route('layanan.nomor-darurat') }}" class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-dark hover:text-mid">Lihat nomor darurat <x-material-icon name="arrow_outward" class="text-[15px]"/></a>
         </section>
     @else
         @php($kk = $anggota->kartuKeluarga)
@@ -45,12 +45,12 @@
                     <span class="text-chip uppercase text-text-secondary font-label-section">Blok</span>
                     <div class="text-headline-sm text-dark font-bold mt-1">{{ $kk->rumah->blok->nama_blok ?? '—' }}</div>
                 </div>
-                <div class="hidden sm:flex items-center text-text-secondary/50">→</div>
+                <div class="hidden sm:flex items-center text-text-secondary/50"><x-material-icon name="arrow_forward" class="text-[18px]"/></div>
                 <div class="flex-1 rounded-2xl bg-soft border border-border-line/40 p-5">
                     <span class="text-chip uppercase text-text-secondary font-label-section">Rumah</span>
                     <div class="text-headline-sm text-dark font-bold mt-1">No. {{ $kk->rumah->nomor_rumah ?? '—' }}</div>
                 </div>
-                <div class="hidden sm:flex items-center text-text-secondary/50">→</div>
+                <div class="hidden sm:flex items-center text-text-secondary/50"><x-material-icon name="arrow_forward" class="text-[18px]"/></div>
                 <div class="flex-1 rounded-2xl bg-dark text-surface-white p-5">
                     <span class="text-chip uppercase text-surface-white/70 font-label-section">Kartu Keluarga</span>
                     <div class="text-headline-sm font-bold mt-1 font-mono">{{ $kk->nomor_kk }}</div>

@@ -41,12 +41,12 @@
                         <a href="{{ route('dashboard') }}" class="hidden sm:inline-flex items-center gap-2 pl-4 pr-2 py-1.5 rounded-full bg-soft border border-border-line/40 hover:border-dark/30 transition-all">
                             <span class="w-7 h-7 rounded-full bg-mid text-surface-white flex items-center justify-center text-xs font-bold">{{ mb_substr(auth()->user()->name, 0, 1) }}</span>
                             <span class="text-xs font-semibold text-dark leading-tight">Portal Warga</span>
-                            <span class="w-6 h-6 rounded-full bg-lime text-dark flex items-center justify-center text-xs font-bold">↗</span>
+                            <span class="w-6 h-6 rounded-full bg-lime text-dark flex items-center justify-center"><x-material-icon name="arrow_outward" class="text-[14px]"/></span>
                         </a>
                     @else
                         <a class="inline-flex items-center gap-2 pl-5 pr-2 py-2 rounded-full bg-dark text-surface-white text-body-md font-semibold hover:bg-mid transition-all shadow-sm active:scale-95 duration-150" href="{{ route('login') }}">
                             <span>Masuk Warga</span>
-                            <span class="w-8 h-8 rounded-full bg-lime text-dark flex items-center justify-center font-bold text-sm">↗</span>
+                            <span class="w-8 h-8 rounded-full bg-lime text-dark flex items-center justify-center"><x-material-icon name="arrow_outward" class="text-[18px]"/></span>
                         </a>
                     @endauth
 
@@ -65,7 +65,10 @@
                 <a data-nav data-nav-section="tentang" class="block px-4 py-2.5 rounded-2xl text-body-md text-on-surface-variant hover:bg-soft hover:text-dark" href="{{ route('beranda') }}#tentang">Tentang</a>
                 <a data-nav data-nav-section="layanan" class="block px-4 py-2.5 rounded-2xl text-body-md text-on-surface-variant hover:bg-soft hover:text-dark" href="{{ route('beranda') }}#layanan">Layanan</a>
                 @auth
-                    <a class="block px-4 py-2.5 rounded-2xl text-body-md font-semibold text-dark bg-soft mt-1" href="{{ route('dashboard') }}">Portal Warga ↗</a>
+                    <a class="flex items-center justify-between px-4 py-2.5 rounded-2xl text-body-md font-semibold text-dark bg-soft mt-1" href="{{ route('dashboard') }}">
+                        <span>Portal Warga</span>
+                        <x-material-icon name="arrow_outward" class="text-[18px]"/>
+                    </a>
                 @endauth
             </div>
         </header>

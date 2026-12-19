@@ -7,7 +7,7 @@
                 <span>/</span>
                 <span class="text-dark font-semibold">Prestasi</span>
             </nav>
-            <div class="mb-4"><a href="{{ route('beranda') }}" class="inline-flex items-center gap-2 text-sm font-semibold text-dark hover:text-mid transition-colors">← Kembali ke beranda</a></div>
+            <div class="mb-4"><a href="{{ route('beranda') }}" class="inline-flex items-center gap-2 text-sm font-semibold text-dark hover:text-mid transition-colors"><x-material-icon name="arrow_back" class="text-[16px]"/> Kembali ke beranda</a></div>
             <h1 class="text-headline-lg text-dark tracking-tight">
                 Prestasi <span class="font-serif italic font-normal text-mid">warga</span>
             </h1>

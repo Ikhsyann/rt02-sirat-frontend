@@ -8,7 +8,7 @@
             <span>/</span>
             <span class="text-dark font-semibold">Keuangan</span>
         </nav>
-        <a href="{{ route('dashboard') }}" class="inline-flex items-center gap-2 text-sm font-semibold text-dark hover:text-mid transition-colors">← Beranda Warga</a>
+        <a href="{{ route('dashboard') }}" class="inline-flex items-center gap-2 text-sm font-semibold text-dark hover:text-mid transition-colors"><x-material-icon name="arrow_back" class="text-[16px]"/> Beranda Warga</a>
 
         <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pt-2">
             <div class="max-w-3xl flex flex-col gap-3">
@@ -39,7 +39,7 @@
         <div class="bg-surface-white border border-border-line p-7 rounded-[24px] flex flex-col justify-between min-h-[190px]">
             <div class="flex items-start justify-between">
                 <span class="text-xs uppercase tracking-wider text-text-secondary font-label-section font-semibold">Pemasukan {{ $periode === 'semua' ? 'total' : 'periode ini' }}</span>
-                <span class="w-7 h-7 rounded-full bg-lime/30 text-dark flex items-center justify-center text-xs font-bold">+</span>
+                <span class="w-7 h-7 rounded-full bg-lime/30 text-dark flex items-center justify-center"><x-material-icon name="add" class="text-[16px]"/></span>
             </div>
             <h2 class="text-3xl lg:text-4xl font-bold tracking-tight text-mid my-2">Rp {{ number_format($pemasukan, 0, ',', '.') }}</h2>
             <p class="text-xs text-text-secondary">Total iuran warga dan sumbangan donatur.</p>
@@ -47,7 +47,7 @@
         <div class="bg-surface-white border border-border-line p-7 rounded-[24px] flex flex-col justify-between min-h-[190px]">
             <div class="flex items-start justify-between">
                 <span class="text-xs uppercase tracking-wider text-text-secondary font-label-section font-semibold">Pengeluaran {{ $periode === 'semua' ? 'total' : 'periode ini' }}</span>
-                <span class="w-7 h-7 rounded-full bg-soft text-dark flex items-center justify-center text-xs font-bold border border-border-line/40">−</span>
+                <span class="w-7 h-7 rounded-full bg-soft text-dark flex items-center justify-center border border-border-line/40"><x-material-icon name="remove" class="text-[16px]"/></span>
             </div>
             <h2 class="text-3xl lg:text-4xl font-bold tracking-tight text-dark my-2">Rp {{ number_format($pengeluaran, 0, ',', '.') }}</h2>
             <p class="text-xs text-text-secondary">Operasional fasum, keamanan, dan kegiatan.</p>

@@ -57,8 +57,8 @@
                 </label>
 
                 @if (Route::has('password.request'))
-                    <a href="{{ route('password.request') }}" class="text-xs font-semibold text-dark hover:text-mid transition-colors">
-                        Lupa kata sandi? <span class="inline-block">↗</span>
+                    <a href="{{ route('password.request') }}" class="inline-flex items-center gap-1 text-xs font-semibold text-dark hover:text-mid transition-colors">
+                        Lupa kata sandi? <x-material-icon name="arrow_outward" class="text-[14px]"/>
                     </a>
                 @endif
             </div>
@@ -66,7 +66,7 @@
             <button type="submit"
                     class="relative w-full inline-flex items-center justify-center mt-2 px-14 py-3.5 rounded-full bg-lime text-dark text-headline-sm font-bold hover:bg-lime/90 transition-all active:scale-[0.98]">
                 <span>Login</span>
-                <span class="absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-dark text-lime flex items-center justify-center">↗</span>
+                <span class="absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-dark text-lime flex items-center justify-center"><x-material-icon name="arrow_outward" class="text-[20px]"/></span>
             </button>
         </form>
 
@@ -79,7 +79,7 @@
         </div>
 
         <div class="pt-4 border-t border-border-line/30 flex items-center justify-between text-xs">
-            <a href="{{ route('beranda') }}" class="inline-flex items-center gap-1.5 text-sm font-semibold text-dark hover:text-mid transition-colors">← Kembali ke beranda</a>
+            <a href="{{ route('beranda') }}" class="inline-flex items-center gap-1.5 text-sm font-semibold text-dark hover:text-mid transition-colors"><x-material-icon name="arrow_back" class="text-[16px]"/> Kembali ke beranda</a>
             <span class="text-text-secondary/60">© {{ now()->year }} RT 02 Graha Indah</span>
         </div>
     </div>

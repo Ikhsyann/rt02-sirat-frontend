@@ -17,9 +17,9 @@
             </p>
             <div class="flex flex-wrap items-center gap-4 justify-center">
                 <a href="{{ route('layanan.keuangan') }}" class="inline-flex items-center gap-3 pl-6 pr-2.5 py-3 rounded-full bg-lime text-dark text-headline-sm font-bold hover:bg-lime/90 transition-all active:scale-95">
-                    Buka Keuangan <span class="w-9 h-9 rounded-full bg-dark text-lime flex items-center justify-center text-base">↗</span>
+                    Buka Keuangan <span class="w-9 h-9 rounded-full bg-dark text-lime flex items-center justify-center"><x-material-icon name="arrow_outward" class="text-[20px]"/></span>
                 </a>
-                <a href="{{ route('beranda') }}" class="text-surface-white/90 hover:text-lime text-body-lg underline underline-offset-8 transition-colors">Kembali ke beranda publik ↗</a>
+                <a href="{{ route('beranda') }}" class="inline-flex items-center gap-1.5 text-surface-white/90 hover:text-lime text-body-lg underline underline-offset-8 transition-colors">Kembali ke beranda publik <x-material-icon name="arrow_outward" class="text-[18px]"/></a>
             </div>
         </div>
     </section>
@@ -44,7 +44,7 @@
                 </div>
                 <span class="mt-5 inline-flex items-center justify-between px-5 py-2.5 rounded-full bg-dark text-surface-white text-xs font-semibold group-hover:bg-mid transition-all">
                     Periksa Laporan Kas
-                    <span class="text-lime">→</span>
+                    <x-material-icon name="arrow_forward" class="text-lime text-[16px]"/>
                 </span>
             </a>
 
@@ -59,7 +59,7 @@
                 </div>
                 <span class="mt-5 inline-flex items-center justify-between px-5 py-2.5 rounded-full bg-dark text-surface-white text-xs font-semibold group-hover:bg-mid transition-all">
                     Buka Daftar Telepon
-                    <span class="text-lime">→</span>
+                    <x-material-icon name="arrow_forward" class="text-lime text-[16px]"/>
                 </span>
             </a>
 
@@ -74,7 +74,7 @@
                 </div>
                 <span class="mt-5 inline-flex items-center justify-between px-5 py-2.5 rounded-full bg-dark text-surface-white text-xs font-semibold group-hover:bg-mid transition-all">
                     Lihat Rincian Keluarga
-                    <span class="text-lime">→</span>
+                    <x-material-icon name="arrow_forward" class="text-lime text-[16px]"/>
                 </span>
             </a>
         </div>
@@ -94,7 +94,7 @@
                 <x-material-icon name="link_off" class="text-3xl text-mid mb-3"/>
                 <h3 class="text-dark text-headline-sm font-bold mb-1">Akun belum terhubung ke data keluarga</h3>
                 <p class="text-text-secondary text-body-md">Akun warga Anda belum dikaitkan oleh pengurus RT ke data AnggotaKeluarga. Silakan hubungi pengurus untuk verifikasi NIK, atau pantau nomor darurat bila butuh bantuan segera.</p>
-                <a href="{{ route('layanan.nomor-darurat') }}" class="mt-4 inline-flex items-center gap-2 text-xs font-semibold text-dark hover:text-mid">Lihat nomor darurat <span>↗</span></a>
+                <a href="{{ route('layanan.nomor-darurat') }}" class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-dark hover:text-mid">Lihat nomor darurat <x-material-icon name="arrow_outward" class="text-[15px]"/></a>
             </div>
         @else
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
@@ -145,7 +145,7 @@
                     Kegiatan mendatang <span class="font-serif italic font-normal text-mid">lingkungan kita</span>
                 </h2>
             </div>
-            <a href="{{ route('kegiatan.index') }}" class="text-xs font-semibold text-dark hover:text-mid transition-colors underline underline-offset-4">Lihat semua arsip kegiatan →</a>
+            <a href="{{ route('kegiatan.index') }}" class="inline-flex items-center gap-1 text-xs font-semibold text-dark hover:text-mid transition-colors underline underline-offset-4">Lihat semua arsip kegiatan <x-material-icon name="arrow_forward" class="text-[15px]"/></a>
         </div>
 
         @if ($agenda->isEmpty())

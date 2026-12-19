@@ -7,9 +7,9 @@
 
         <div class="flex items-center gap-2">
             @if ($paginator->onFirstPage())
-                <span class="px-4 py-2 rounded-full border border-text-secondary/20 text-xs font-medium text-text-secondary/40 cursor-not-allowed">← Sebelumnya</span>
+                <span class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-text-secondary/20 text-xs font-medium text-text-secondary/40 cursor-not-allowed"><x-material-icon name="arrow_back" class="text-[14px]"/> Sebelumnya</span>
             @else
-                <a href="{{ $paginator->previousPageUrl() }}" rel="prev" class="px-4 py-2 rounded-full border border-text-secondary/30 text-xs font-medium text-text-secondary hover:text-dark hover:bg-soft transition-all">← Sebelumnya</a>
+                <a href="{{ $paginator->previousPageUrl() }}" rel="prev" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-text-secondary/30 text-xs font-medium text-text-secondary hover:text-dark hover:bg-soft transition-all"><x-material-icon name="arrow_back" class="text-[14px]"/> Sebelumnya</a>
             @endif
 
             @foreach ($elements as $page)
@@ -28,9 +28,9 @@
             @endforeach
 
             @if ($paginator->hasMorePages())
-                <a href="{{ $paginator->nextPageUrl() }}" rel="next" class="px-4 py-2 rounded-full bg-lime text-dark text-xs font-semibold hover:bg-lime/90 transition-all active:scale-95">Selanjutnya →</a>
+                <a href="{{ $paginator->nextPageUrl() }}" rel="next" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-lime text-dark text-xs font-semibold hover:bg-lime/90 transition-all active:scale-95">Selanjutnya <x-material-icon name="arrow_forward" class="text-[14px]"/></a>
             @else
-                <span class="px-4 py-2 rounded-full bg-lime/40 text-dark/50 text-xs font-semibold cursor-not-allowed">Selanjutnya →</span>
+                <span class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-lime/40 text-dark/50 text-xs font-semibold cursor-not-allowed">Selanjutnya <x-material-icon name="arrow_forward" class="text-[14px]"/></span>
             @endif
         </div>
     </nav>

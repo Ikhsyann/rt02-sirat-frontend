@@ -4,7 +4,8 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
 
-        <title>{{ config('app.name', 'SIRAT') }} RT 02 — Portal Warga</title>
+        @php($appName = config('app.name', 'SIRAT RT 02'))
+        <title>{{ str_contains($appName, 'RT 02') ? $appName : $appName . ' RT 02' }} — Portal Warga</title>
 
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

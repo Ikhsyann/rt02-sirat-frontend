@@ -17,10 +17,10 @@
             <div class="flex flex-wrap items-center gap-5 justify-center">
                 <a class="inline-flex items-center gap-3 pl-6 pr-2.5 py-3 rounded-full bg-lime text-dark text-headline-sm font-bold shadow-lg shadow-lime/20 hover:bg-lime/90 transition-all active:scale-95 duration-150" href="{{ route('login') }}">
                     Masuk ke Portal Warga
-                    <span class="w-9 h-9 rounded-full bg-dark text-lime flex items-center justify-center font-bold text-base">↗</span>
+                    <span class="w-9 h-9 rounded-full bg-dark text-lime flex items-center justify-center"><x-material-icon name="arrow_outward" class="text-[20px]"/></span>
                 </a>
                 <a class="inline-flex items-center gap-2 text-surface-white hover:text-lime text-body-lg underline underline-offset-8 transition-colors" href="{{ route('kegiatan.index') }}">
-                    Lihat Arsip Kegiatan <span class="text-lime font-bold">↗</span>
+                    Lihat Arsip Kegiatan <x-material-icon name="arrow_outward" class="text-lime text-[18px]"/>
                 </a>
             </div>
         </div>
@@ -120,8 +120,8 @@
                 </h2>
             </div>
             <div class="flex items-center gap-2 self-end sm:self-auto">
-                <button aria-label="Sebelumnya" data-scroll-left data-scroll-target="#karusel-kegiatan" class="w-11 h-11 rounded-full border border-border-line flex items-center justify-center text-dark hover:bg-soft hover:border-dark transition-colors active:scale-95">‹</button>
-                <button aria-label="Selanjutnya" data-scroll-right data-scroll-target="#karusel-kegiatan" class="w-11 h-11 rounded-full border border-border-line flex items-center justify-center text-dark hover:bg-soft hover:border-dark transition-colors active:scale-95">›</button>
+                <button aria-label="Sebelumnya" data-scroll-left data-scroll-target="#karusel-kegiatan" class="w-11 h-11 rounded-full border border-border-line flex items-center justify-center text-dark hover:bg-soft hover:border-dark transition-colors active:scale-95"><x-material-icon name="chevron_left" class="text-[22px]"/></button>
+                <button aria-label="Selanjutnya" data-scroll-right data-scroll-target="#karusel-kegiatan" class="w-11 h-11 rounded-full border border-border-line flex items-center justify-center text-dark hover:bg-soft hover:border-dark transition-colors active:scale-95"><x-material-icon name="chevron_right" class="text-[22px]"/></button>
             </div>
         </div>
 
@@ -190,7 +190,7 @@
                 </div>
                 <div class="mt-6 pt-4">
                     <a class="inline-flex items-center justify-between w-full px-4 py-2.5 rounded-full bg-lime text-dark text-body-md font-bold hover:bg-lime/90 transition-all active:scale-95 duration-150" href="#kontak">
-                        Hubungi Pengurus <span class="font-bold text-xs">↗</span>
+                        Hubungi Pengurus <x-material-icon name="arrow_outward" class="text-[16px]"/>
                     </a>
                 </div>
             </div>

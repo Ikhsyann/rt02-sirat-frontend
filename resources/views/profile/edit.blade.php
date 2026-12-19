@@ -5,7 +5,7 @@
             <span>/</span>
             <span class="text-dark font-semibold">Profil</span>
         </nav>
-        <a href="{{ route('dashboard') }}" class="inline-flex items-center gap-2 text-sm font-semibold text-dark hover:text-mid transition-colors">← Beranda Warga</a>
+        <a href="{{ route('dashboard') }}" class="inline-flex items-center gap-2 text-sm font-semibold text-dark hover:text-mid transition-colors"><x-material-icon name="arrow_back" class="text-[16px]"/> Beranda Warga</a>
     </section>
 
     <div class="flex flex-col gap-3 max-w-3xl mx-auto w-full">

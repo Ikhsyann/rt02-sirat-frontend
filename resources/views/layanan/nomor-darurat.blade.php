@@ -8,7 +8,7 @@
             <span>/</span>
             <span class="text-dark font-semibold">Nomor Darurat</span>
         </nav>
-        <a href="{{ route('dashboard') }}" class="inline-flex items-center gap-2 text-sm font-semibold text-dark hover:text-mid transition-colors">← Beranda Warga</a>
+        <a href="{{ route('dashboard') }}" class="inline-flex items-center gap-2 text-sm font-semibold text-dark hover:text-mid transition-colors"><x-material-icon name="arrow_back" class="text-[16px]"/> Beranda Warga</a>
 
         <div class="max-w-3xl flex flex-col gap-3">
             <h1 class="text-headline-lg text-dark tracking-tight font-bold">

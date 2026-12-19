@@ -10,7 +10,7 @@
                 <span class="text-dark font-semibold line-clamp-1 max-w-[40ch]">{{ $kegiatan->nama_kegiatan }}</span>
             </nav>
             <a href="{{ route('kegiatan.index') }}" class="inline-flex items-center gap-2 text-sm font-semibold text-dark hover:text-mid transition-colors">
-                <span>←</span> Kembali ke daftar berita
+                <x-material-icon name="arrow_back" class="text-[16px]"/> Kembali ke daftar berita
             </a>
         </div>
 
@@ -77,7 +77,7 @@
                             <a href="{{ route('kegiatan.show', $item) }}" class="text-dark font-semibold text-sm leading-snug hover:text-mid transition-colors line-clamp-2">
                                 {{ $item->nama_kegiatan }}
                             </a>
-                            <a href="{{ route('kegiatan.show', $item) }}" class="text-[11px] text-text-secondary hover:text-dark transition-colors">baca selengkapnya <span>↗</span></a>
+                            <a href="{{ route('kegiatan.show', $item) }}" class="inline-flex items-center gap-1 text-[11px] text-text-secondary hover:text-dark transition-colors">baca selengkapnya <x-material-icon name="arrow_outward" class="text-[13px]"/></a>
                         </li>
                     @endforeach
                 </ul>
